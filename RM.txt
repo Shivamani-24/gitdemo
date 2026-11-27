@@ -1,0 +1,27 @@
+# Hi, I'm Shivamani
+
+**B.Tech CSE Student | Developer | AI Enthusiast**
+
+Currently pursuing Computer Science Engineering at MGIT, interested in building practical applications and exploring emerging technologies.
+
+### Technical Skills
+- **Languages:** Python, Java, JavaScript
+- **Web:** HTML, CSS, Node.js, Express.js
+- **Database:** MySQL, MongoDB
+- **Tools:** Git, GitHub, Docker, Jenkins
+- **AI/ML:** YOLO, MediaPipe, NumPy, Pandas
+
+### Projects
+- **JalaRaksha:** AI-based groundwater risk advisor.
+- **AI-FoodAssist:** Vision-based food assistance system.
+
+### Interests
+Artificial Intelligence, Backend Development, Computer Vision and DevOps.
+
+### GitHub Stats
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&hide_border=true)
+
+### Connect
+[GitHub](https://github.com/YOUR_USERNAME)
+
+*Learning, building and improving.*
